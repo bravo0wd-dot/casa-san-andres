@@ -1,0 +1,12 @@
+{
+  "name": "casa-san-andres-web",
+  "version": "1.0.0",
+  "description": "Sitio web para Casa San Andrés - Hospedaje en Pasto, Nariño, Colombia",
+  "scripts": {
+    "dev": "live-server --host=192.168.80.73",
+    "start": "live-server --host=192.168.80.73"
+  },
+  "dependencies": {
+    "live-server": "^1.2.2"
+  }
+}

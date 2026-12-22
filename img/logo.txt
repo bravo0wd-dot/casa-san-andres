@@ -1,0 +1,3 @@
+<!-- logo.svg: Logo unificado de Casa San Andrés.
+Marca principal en color negro o sobre fondo transparente.
+Versión clara para uso sobre fondos claros y oscuros. -->
